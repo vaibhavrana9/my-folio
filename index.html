@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Nav bar -->
+    <nav class="navbar">
+        <div class="logo">MY.<span>FOLIO</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    
+    <!-- Hero section -->
+    <section id="home" class="page-section hero">
+        <div class="container fade-in">
+            <h1>Hi, I'm <span>Folio</span></h1>
+            <p class="tagline">A passionate Web Developer creating digital experiences.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="page-section about">
+        <div class="container slide-up">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I am a creative developer who loves turning complex problems into simple, beautiful, and intuitive designs. When I'm not coding, you can find me exploring new technologies, designing user interfaces, or drinking way too much coffee.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects" class="page-section projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <div class="project-card slide-up">
+                    <div class="project-image" style="background: #e2e8f0;"></div>
+                    <div class="project-info">
+                        <h3>E-Commerce Website</h3>
+                        <p>A fully responsive online store built with modern web technologies.</p>
+                        <a href="#" class="btn-small">Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-card slide-up" style="animation-delay: 0.2s;">
+                    <div class="project-image" style="background: #cbd5e1;"></div>
+                    <div class="project-info">
+                        <h3>Weather App</h3>
+                        <p>A dynamic application that fetches real-time weather data.</p>
+                        <a href="#" class="btn-small">Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-card slide-up" style="animation-delay: 0.4s;">
+                    <div class="project-image" style="background: #94a3b8;"></div>
+                    <div class="project-info">
+                        <h3>Task Manager</h3>
+                        <p>A productivity tool to help users track and manage daily goals.</p>
+                        <a href="#" class="btn-small">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="page-section contact">
+        <div class="container fade-in">
+            <h2>Get In Touch</h2>
+            <p>Have a project in mind or just want to say hi?</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MY.FOLIO reserved All Rights.</p>
+    </footer>
+
+</body>
+</html>
